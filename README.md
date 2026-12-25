@@ -23,7 +23,7 @@ backend architecture · databases · algorithms · machine learning
 ### a few things i've built
 
 **[bioinfo](https://github.com/aanwwya/bioinfo)**
-small bioinformatics projects built with Python.
+small bioinformatics projects built with python.
 
 **[soundgraph](https://github.com/aanwwya/soundgraph)**
 a visual exploration of music through genres and artists.
