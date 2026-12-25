@@ -1,7 +1,5 @@
 # hi, i'm ananya :3
 
-physio student • exploring computer science, ml & dsa
-
 i enjoy building things that are useful, interesting, and a little unconventional.
 
 ---
